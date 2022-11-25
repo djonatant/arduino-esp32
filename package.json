@@ -12,5 +12,8 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/espressif/arduino-esp32"
+  },
+  "optionalDependencies": {
+    "framework-arduinoespressif32": "github:djonatant/arduino-esp32#7d7f45e2f72ca8982b26f31b60ae3b630402bb18"
   }
 }
